@@ -51,7 +51,7 @@ To create a development build to test changes or to debug something, execute `bu
 To start the game using this build, you can use the following modline:
 
 ```cmd
--mod=@CBA_A3;@ACE3;@ZEN;z\mts_presentation
+-mod=@CBA_A3;z\mts_presentation
 ```
 
 ## Creating a Release Build
