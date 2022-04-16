@@ -14,8 +14,6 @@ This page describes how you can setup your development environment for Metis Pre
 - Run Arma 3 and Arma 3 Tools directly from steam once to install registry entries (and again after every update)
 - [Python 3.x](https://www.python.org/downloads/)
 - [CBA](https://github.com/CBATeam/CBA_A3/releases/latest) mod
-- [ACE3](https://github.com/acemod/ACE3/releases/latest) mod
-- [ZEN](https://github.com/zen-mod/ZEN/releases/latest) mod
 
 ## Why so complicated?
 
