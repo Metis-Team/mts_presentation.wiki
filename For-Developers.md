@@ -17,7 +17,7 @@ This page describes how you can setup your development environment for Metis Pre
 
 ## Why so complicated?
 
-Metis Presentation uses macros to simplify things and give the developer access to a better debug process, which requires a stricter build environment. The structure of this development environment also allows for [file patching](#7-file-patching), which is very useful for debugging.
+Metis Presentation uses macros to simplify things and give the developer access to a better debug process, which requires a stricter build environment. The structure of this development environment also allows for [file patching](#file-patching), which is very useful for debugging.
 
 Not offering .exes for the Python scripts we use, allows us to make easy changes without the hassle of compiling self-extracting .exes all the time.
 
